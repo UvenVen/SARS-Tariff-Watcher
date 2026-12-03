@@ -1,5 +1,19 @@
 [
   {
+    "timestamp": "2026-12-03T15:34:40.277956+00:00",
+    "status": "changed",
+    "added_count": 6,
+    "removed_count": 5,
+    "added_preview": [
+      "4 December 2026 New! GG R Amendment to Part 1 of Schedule No. 2, by the insertion of various items under item 213.03, in order to impose anti-dumping duties on imports of 3 mm, 4 mm, 5 mm and 6 mm cle",
+      "20 November 2026 GG 55748 R.8193 Amendment to Part 1 of Schedule No. 1, by the substitution of various tariff subheadings, to implement the phase down rates of customs duties in terms of the African C",
+      "20 November 2026 GG 55748 R.8192 Amendment to Part 1 of Schedule No. 1, to provide for technical amendments, by the insertion of new 8-digit tariff subheadings under Chapters 3, 29, 39, 70, 73, 74, 82",
+      "20 November 2026 GG 55748 R.8191 Amendment to Part 1 of Schedule No. 3, by the deletion of rebate item 320.01/8302.42.90/01.08 as well as the insertion of rebate item 320.01/8302.42.9/01.07 and the su",
+      "20 November 2026 GG 55748 R.8190 Amendment to Part 2 of Schedule No. 4, by the substitution of rebate item 460.17/00.00/04.00 in order to delete the reference to tariff subheading 8201.52.15 as this i"
+    ],
+    "row_count": 96
+  },
+  {
     "timestamp": "2026-12-03T06:32:35.600691+00:00",
     "status": "unchanged",
     "added_count": 0,
@@ -1652,14 +1666,6 @@
   },
   {
     "timestamp": "2026-10-13T23:29:18.186620+00:00",
-    "status": "unchanged",
-    "added_count": 0,
-    "removed_count": 0,
-    "added_preview": [],
-    "row_count": 76
-  },
-  {
-    "timestamp": "2026-10-13T19:44:12.590953+00:00",
     "status": "unchanged",
     "added_count": 0,
     "removed_count": 0,
