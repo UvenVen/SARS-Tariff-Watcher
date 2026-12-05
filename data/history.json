@@ -1,5 +1,13 @@
 [
   {
+    "timestamp": "2026-12-05T15:19:58.908335+00:00",
+    "status": "unchanged",
+    "added_count": 0,
+    "removed_count": 0,
+    "added_preview": [],
+    "row_count": 96
+  },
+  {
     "timestamp": "2026-12-04T22:49:23.041479+00:00",
     "status": "unchanged",
     "added_count": 0,
@@ -1665,13 +1673,5 @@
       "9 October 2026 GG 55506 R.7991 Amendment to Part 1 of Schedule No. 2, by the substitution of various items under item 215.02 in order to list the rebate items intended to be excluded from the applicab"
     ],
     "row_count": 79
-  },
-  {
-    "timestamp": "2026-10-15T11:01:42.693550+00:00",
-    "status": "unchanged",
-    "added_count": 0,
-    "removed_count": 0,
-    "added_preview": [],
-    "row_count": 76
   }
 ]
