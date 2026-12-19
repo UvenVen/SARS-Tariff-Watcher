@@ -1,5 +1,13 @@
 [
   {
+    "timestamp": "2026-12-19T19:22:58.903715+00:00",
+    "status": "unchanged",
+    "added_count": 0,
+    "removed_count": 0,
+    "added_preview": [],
+    "row_count": 96
+  },
+  {
     "timestamp": "2026-12-19T18:03:44.714230+00:00",
     "status": "unchanged",
     "added_count": 0,
@@ -1641,14 +1649,6 @@
       "30 October 2026 New! GG 55645 R.8119 Amendment of provisional payment in relation to safeguard duties against the alleged increase on imports of office paper, classifiable under tariff subheadings 480",
       "30 October 2026 New! GG 55645 R.8120 Imposition of provisional payment in relation to anti-dumping duties against the increased imports of other screws fully threaded with hexagon heads and other bolt"
     ],
-    "row_count": 81
-  },
-  {
-    "timestamp": "2026-10-30T06:48:57.814085+00:00",
-    "status": "unchanged",
-    "added_count": 0,
-    "removed_count": 0,
-    "added_preview": [],
     "row_count": 81
   }
 ]
