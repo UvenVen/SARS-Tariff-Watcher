@@ -1,5 +1,13 @@
 [
   {
+    "timestamp": "2026-12-19T11:38:39.070244+00:00",
+    "status": "unchanged",
+    "added_count": 0,
+    "removed_count": 0,
+    "added_preview": [],
+    "row_count": 96
+  },
+  {
     "timestamp": "2026-12-18T20:11:24.620470+00:00",
     "status": "unchanged",
     "added_count": 0,
@@ -1648,13 +1656,5 @@
       "16 October 2026 GG 55544 R.8024 Imposition of provisional payment in relation to safeguard duties against the alleged increase on imports of office paper, classifiable under tariff subheadings 4802.56"
     ],
     "row_count": 81
-  },
-  {
-    "timestamp": "2026-10-29T12:29:45.428608+00:00",
-    "status": "unchanged",
-    "added_count": 0,
-    "removed_count": 0,
-    "added_preview": [],
-    "row_count": 79
   }
 ]
