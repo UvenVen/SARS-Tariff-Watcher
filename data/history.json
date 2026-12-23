@@ -1,5 +1,13 @@
 [
   {
+    "timestamp": "2026-12-23T13:18:14.818940+00:00",
+    "status": "unchanged",
+    "added_count": 0,
+    "removed_count": 0,
+    "added_preview": [],
+    "row_count": 96
+  },
+  {
     "timestamp": "2026-12-22T21:07:44.743874+00:00",
     "status": "unchanged",
     "added_count": 0,
@@ -1635,17 +1643,5 @@
       "3 November 2026 New! GG R Amendment to Part 3 of Schedule No. 6, as a consequence of the reduction in the general fuel levy as announced by the Minister of Finance on 21 October 2026; the diesel refun"
     ],
     "row_count": 83
-  },
-  {
-    "timestamp": "2026-11-02T15:01:52.804016+00:00",
-    "status": "changed",
-    "added_count": 3,
-    "removed_count": 2,
-    "added_preview": [
-      "3 November 2026 New! GG R Amendment to Part 5A of Schedule No. 1, to provide for a reduction of 150c/li in the rate of the general fuel levy from 410c/li to 260c/li on petrol and a reduction of 300c/l",
-      "30 October 2026 GG 55645 R.8119 Amendment of provisional payment in relation to safeguard duties against the alleged increase on imports of office paper, classifiable under tariff subheadings 4802.56.",
-      "30 October 2026 GG 55645 R.8120 Imposition of provisional payment in relation to anti-dumping duties against the increased imports of other screws fully threaded with hexagon heads and other bolts wit"
-    ],
-    "row_count": 82
   }
 ]
