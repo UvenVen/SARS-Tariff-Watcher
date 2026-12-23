@@ -1,5 +1,13 @@
 [
   {
+    "timestamp": "2026-12-23T19:26:49.645353+00:00",
+    "status": "unchanged",
+    "added_count": 0,
+    "removed_count": 0,
+    "added_preview": [],
+    "row_count": 96
+  },
+  {
     "timestamp": "2026-12-23T13:18:14.818940+00:00",
     "status": "unchanged",
     "added_count": 0,
@@ -1632,16 +1640,6 @@
     "added_count": 0,
     "removed_count": 0,
     "added_preview": [],
-    "row_count": 83
-  },
-  {
-    "timestamp": "2026-11-02T22:06:54.170446+00:00",
-    "status": "changed",
-    "added_count": 1,
-    "removed_count": 0,
-    "added_preview": [
-      "3 November 2026 New! GG R Amendment to Part 3 of Schedule No. 6, as a consequence of the reduction in the general fuel levy as announced by the Minister of Finance on 21 October 2026; the diesel refun"
-    ],
     "row_count": 83
   }
 ]
