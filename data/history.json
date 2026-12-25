@@ -1,5 +1,13 @@
 [
   {
+    "timestamp": "2026-12-25T20:57:42.393595+00:00",
+    "status": "unchanged",
+    "added_count": 0,
+    "removed_count": 0,
+    "added_preview": [],
+    "row_count": 96
+  },
+  {
     "timestamp": "2026-12-25T19:33:34.998514+00:00",
     "status": "unchanged",
     "added_count": 0,
@@ -1630,13 +1638,5 @@
       "6 November 2026 New! GG R Amendment to Part 3 of Schedule No. 6, as a consequence of the reduction in the general fuel levy as announced by the Minister of Finance on as announced by the Minister of F"
     ],
     "row_count": 89
-  },
-  {
-    "timestamp": "2026-11-04T21:35:50.907767+00:00",
-    "status": "unchanged",
-    "added_count": 0,
-    "removed_count": 0,
-    "added_preview": [],
-    "row_count": 83
   }
 ]
