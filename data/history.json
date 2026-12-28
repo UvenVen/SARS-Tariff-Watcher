@@ -1,5 +1,13 @@
 [
   {
+    "timestamp": "2026-12-28T23:38:16.605703+00:00",
+    "status": "unchanged",
+    "added_count": 0,
+    "removed_count": 0,
+    "added_preview": [],
+    "row_count": 96
+  },
+  {
     "timestamp": "2026-12-28T23:11:01.440387+00:00",
     "status": "unchanged",
     "added_count": 0,
@@ -1613,14 +1621,6 @@
   },
   {
     "timestamp": "2026-11-07T19:42:29.853092+00:00",
-    "status": "unchanged",
-    "added_count": 0,
-    "removed_count": 0,
-    "added_preview": [],
-    "row_count": 89
-  },
-  {
-    "timestamp": "2026-11-07T18:28:00.762085+00:00",
     "status": "unchanged",
     "added_count": 0,
     "removed_count": 0,
