@@ -1,5 +1,13 @@
 [
   {
+    "timestamp": "2027-01-01T21:52:03.872003+00:00",
+    "status": "unchanged",
+    "added_count": 0,
+    "removed_count": 0,
+    "added_preview": [],
+    "row_count": 96
+  },
+  {
     "timestamp": "2027-01-01T21:08:43.021609+00:00",
     "status": "unchanged",
     "added_count": 0,
@@ -1618,13 +1626,5 @@
       "6 November 2026 GG 55680 R.8153 Amendment to Part 5A of Schedule No. 1, to provide for an increase of 100c/li in the rate of the general fuel levy from 310c/li to 410c/li on petrol and an increase of "
     ],
     "row_count": 90
-  },
-  {
-    "timestamp": "2026-11-11T22:20:52.237719+00:00",
-    "status": "unchanged",
-    "added_count": 0,
-    "removed_count": 0,
-    "added_preview": [],
-    "row_count": 89
   }
 ]
